@@ -1,0 +1,6 @@
+[package]
+name = "chapitre_07_structs_enums_pattern_matching"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

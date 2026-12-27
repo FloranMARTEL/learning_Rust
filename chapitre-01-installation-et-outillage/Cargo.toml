@@ -1,0 +1,6 @@
+[package]
+name = "chapitre_01_installation_et_outillage"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

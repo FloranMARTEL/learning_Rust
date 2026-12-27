@@ -1,0 +1,6 @@
+[package]
+name = "chapitre_10_traits_et_generiques"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

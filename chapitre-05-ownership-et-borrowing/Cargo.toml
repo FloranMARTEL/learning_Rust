@@ -1,0 +1,6 @@
+[package]
+name = "chapitre_05_ownership_et_borrowing"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

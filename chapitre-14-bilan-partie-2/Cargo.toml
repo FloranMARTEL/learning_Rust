@@ -1,0 +1,6 @@
+[package]
+name = "chapitre_14_bilan_partie_2"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

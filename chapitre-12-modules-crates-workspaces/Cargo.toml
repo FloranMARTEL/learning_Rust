@@ -1,0 +1,8 @@
+[package]
+name = "chapitre_12_modules_crates_workspaces"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[workspace]

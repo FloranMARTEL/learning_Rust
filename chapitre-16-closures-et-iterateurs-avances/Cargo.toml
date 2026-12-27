@@ -1,0 +1,6 @@
+[package]
+name = "chapitre_16_closures_et_iterateurs_avances"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
