@@ -51,7 +51,7 @@ fn char_count_empty_and_ascii() {
 fn char_count_accents_and_emoji_count_characters_not_bytes() {
     assert_eq!(char_count("é"), 1);
     assert_eq!(char_count("🦀"), 1);
-    assert_eq!(char_count("café 🦀"), 7);
+    assert_eq!(char_count("café 🦀"), 6);
 }
 
 #[test]
