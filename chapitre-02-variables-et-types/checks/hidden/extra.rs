@@ -44,5 +44,5 @@ fn area_checked_asymmetric_products() {
     assert_eq!(area_checked(2, u32::MAX / 2), Some(u32::MAX - 1));
     assert_eq!(area_checked(65535, 65537), Some(u32::MAX));
     assert_eq!(area_checked(3, u32::MAX / 2), None);
-    assert_eq!(area_checked(65_536, 65_535), None);
+    assert_eq!(area_checked(65_536, 65_536), None);
 }
