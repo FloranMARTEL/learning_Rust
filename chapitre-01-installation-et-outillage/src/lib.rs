@@ -25,7 +25,7 @@ pub fn line_count(s: &str) -> usize {
         nb_l -= 1;
     }
 
-    return nb_l;
+    nb_l
 }
 
 /// Compte le nombre de mots de `s`.
@@ -41,12 +41,13 @@ pub fn word_count(s: &str) -> usize {
 
     let mut word_start = false;
 
-    const SPACE_CHARACTERS: [char; 4] = ['\n', ' ', '\t', '\r'];
+    //const SPACE_CHARACTERS: [char; 4] = ['\n', ' ', '\t', '\r'];
 
     for c in s.chars() {
-        if !SPACE_CHARACTERS.contains(&c) {
+        if !c.is_whitespace() {
+            //SPACE_CHARACTERS.contains(&c) {
             word_start = true;
-        } else if word_start && SPACE_CHARACTERS.contains(&c) {
+        } else if word_start && c.is_whitespace() {
             nb_word += 1;
             word_start = false;
         }
@@ -56,7 +57,7 @@ pub fn word_count(s: &str) -> usize {
         nb_word += 1;
     }
 
-    return nb_word;
+    nb_word
 }
 
 /// Compte le nombre de caractères Unicode (scalaires) de `s`.
@@ -73,7 +74,7 @@ pub fn char_count(s: &str) -> usize {
         nb_c += 1;
     }
 
-    return nb_c;
+    nb_c
 }
 
 /// Produit un résumé formaté de `s`.
@@ -89,5 +90,5 @@ pub fn summary(s: &str) -> String {
     let words = word_count(s);
     let chars = char_count(s);
 
-    return format!("{lines} lignes, {words} mots, {chars} caracteres");
+    format!("{lines} lignes, {words} mots, {chars} caracteres")
 }
